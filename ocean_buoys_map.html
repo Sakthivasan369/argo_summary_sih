@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_abb17c2043522e92bfdfce8697dd2358 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_abb17c2043522e92bfdfce8697dd2358" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_abb17c2043522e92bfdfce8697dd2358 = L.map(
+                "map_abb17c2043522e92bfdfce8697dd2358",
+                {
+                    center: [12.0, 70.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_f53aaf07f304206369fb55e78c64e942 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f53aaf07f304206369fb55e78c64e942.addTo(map_abb17c2043522e92bfdfce8697dd2358);
+        
+    
+            var marker_b804ec8089ef22f7865d588031e35dde = L.marker(
+                [10.5, 72.3],
+                {
+}
+            ).addTo(map_abb17c2043522e92bfdfce8697dd2358);
+        
+    
+            var icon_f8fb6fcba66e51e5baec7317e44793a8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5878982a8f0c7ec36e244ae715ba4ada = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1e48baaa39d3a2a17297057a628ce92 = $(`<div id="html_a1e48baaa39d3a2a17297057a628ce92" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px'>                 <h4>Buoy A1</h4>                 <p><b>Region:</b> Bay of Bengal</p>                 <p><b>Temperature:</b> 25.3°C</p>                 <p><b>Salinity:</b> 34.6 PSU</p>                 <p><b>Pressure:</b> 1004.3 hPa</p>                 <p><b>Date:</b> 2025-12-31</p>             </div>             </div>`)[0];
+                popup_5878982a8f0c7ec36e244ae715ba4ada.setContent(html_a1e48baaa39d3a2a17297057a628ce92);
+            
+        
+
+        marker_b804ec8089ef22f7865d588031e35dde.bindPopup(popup_5878982a8f0c7ec36e244ae715ba4ada)
+        ;
+
+        
+    
+    
+            marker_b804ec8089ef22f7865d588031e35dde.bindTooltip(
+                `<div>
+                     Buoy A1 - 25.3°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b804ec8089ef22f7865d588031e35dde.setIcon(icon_f8fb6fcba66e51e5baec7317e44793a8);
+            
+    
+            var marker_7176555f528ef535c824ac129e054ce6 = L.marker(
+                [11.2, 73.1],
+                {
+}
+            ).addTo(map_abb17c2043522e92bfdfce8697dd2358);
+        
+    
+            var icon_c73bb8fb3cecbd7874b13a90d5b5bec0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58baec2280758fb27cc983c649a9a4c6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bfdb72af5bab7637259a3d50c08a841b = $(`<div id="html_bfdb72af5bab7637259a3d50c08a841b" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px'>                 <h4>Buoy B1</h4>                 <p><b>Region:</b> Bay of Bengal</p>                 <p><b>Temperature:</b> 25.5°C</p>                 <p><b>Salinity:</b> 34.0 PSU</p>                 <p><b>Pressure:</b> 1013.7 hPa</p>                 <p><b>Date:</b> 2025-12-31</p>             </div>             </div>`)[0];
+                popup_58baec2280758fb27cc983c649a9a4c6.setContent(html_bfdb72af5bab7637259a3d50c08a841b);
+            
+        
+
+        marker_7176555f528ef535c824ac129e054ce6.bindPopup(popup_58baec2280758fb27cc983c649a9a4c6)
+        ;
+
+        
+    
+    
+            marker_7176555f528ef535c824ac129e054ce6.bindTooltip(
+                `<div>
+                     Buoy B1 - 25.5°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7176555f528ef535c824ac129e054ce6.setIcon(icon_c73bb8fb3cecbd7874b13a90d5b5bec0);
+            
+    
+            var marker_e4ef3d33e4772b544523c5355c091cb8 = L.marker(
+                [15.8, 68.2],
+                {
+}
+            ).addTo(map_abb17c2043522e92bfdfce8697dd2358);
+        
+    
+            var icon_c32f726375790981bb61c3f91edbb005 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c302c932d74d5e77ee4ef6bcb745408a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7183c37d34f4ab419494c4348fc40426 = $(`<div id="html_7183c37d34f4ab419494c4348fc40426" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px'>                 <h4>Buoy C1</h4>                 <p><b>Region:</b> Arabian Sea</p>                 <p><b>Temperature:</b> 27.0°C</p>                 <p><b>Salinity:</b> 34.8 PSU</p>                 <p><b>Pressure:</b> 1001.1 hPa</p>                 <p><b>Date:</b> 2025-12-31</p>             </div>             </div>`)[0];
+                popup_c302c932d74d5e77ee4ef6bcb745408a.setContent(html_7183c37d34f4ab419494c4348fc40426);
+            
+        
+
+        marker_e4ef3d33e4772b544523c5355c091cb8.bindPopup(popup_c302c932d74d5e77ee4ef6bcb745408a)
+        ;
+
+        
+    
+    
+            marker_e4ef3d33e4772b544523c5355c091cb8.bindTooltip(
+                `<div>
+                     Buoy C1 - 27.0°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e4ef3d33e4772b544523c5355c091cb8.setIcon(icon_c32f726375790981bb61c3f91edbb005);
+            
+    
+            var marker_88e3ea44575b81b1fa85f7427ed24e47 = L.marker(
+                [16.1, 69.5],
+                {
+}
+            ).addTo(map_abb17c2043522e92bfdfce8697dd2358);
+        
+    
+            var icon_17349e35ad329020daffded9533d256a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "tint",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e33f48746b57d6608abde913b38a49c4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cd62122ff114733fadf45223134a8319 = $(`<div id="html_cd62122ff114733fadf45223134a8319" style="width: 100.0%; height: 100.0%;">             <div style='width: 200px'>                 <h4>Buoy D1</h4>                 <p><b>Region:</b> Arabian Sea</p>                 <p><b>Temperature:</b> 28.0°C</p>                 <p><b>Salinity:</b> 34.6 PSU</p>                 <p><b>Pressure:</b> 1009.1 hPa</p>                 <p><b>Date:</b> 2025-12-31</p>             </div>             </div>`)[0];
+                popup_e33f48746b57d6608abde913b38a49c4.setContent(html_cd62122ff114733fadf45223134a8319);
+            
+        
+
+        marker_88e3ea44575b81b1fa85f7427ed24e47.bindPopup(popup_e33f48746b57d6608abde913b38a49c4)
+        ;
+
+        
+    
+    
+            marker_88e3ea44575b81b1fa85f7427ed24e47.bindTooltip(
+                `<div>
+                     Buoy D1 - 28.0°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_88e3ea44575b81b1fa85f7427ed24e47.setIcon(icon_17349e35ad329020daffded9533d256a);
+            
+</script>
+</html>

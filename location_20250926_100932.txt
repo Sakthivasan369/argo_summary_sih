@@ -1,0 +1,14 @@
+DEVICE LOCATION INFORMATION
+==================================================
+
+Coordinates: 19.0652, 73.0289
+City: Navi Mumbai
+Region: Maharashtra
+Country: India
+Postal Code: 400703
+Timezone: Asia/Kolkata
+IP Address: 14.96.234.22
+ISP: Tata Teleservices LTD - Tata Indicom - Cdma Division
+Retrieved: 2025-09-26 10:09:32
+
+Google Maps: https://maps.google.com/?q=19.0652,73.0289

@@ -1,0 +1,10 @@
+ pip install cupy-cuda12x                                                                                                                                   1 ✘  rapids-23  
+conda install -c rapidsai -c nvidia -c conda-forge cudf=23.12 python=3.10 cudatoolkit=12.0
+
+Collecting cupy-cuda12x
+  Using cached cupy_cuda12x-13.6.0-cp310-cp310-manylinux2014_x86_64.whl.metadata (2.4 kB)
+Requirement already satisfied: numpy<2.6,>=1.22 in /home/sakthivasan369/miniconda3/envs/rapids-23/lib/python3.10/site-packages (from cupy-cuda12x) (2.2.6)
+Collecting fastrlock>=0.5 (from cupy-cuda12x)
+  Using cached fastrlock-0.8.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_28_x86_64.whl.metadata (7.7 kB)
+Downloading cupy_cuda12x-13.6.0-cp310-cp310-manylinux2014_x86_64.whl (112.2 MB)
+   ━━━━━━━━━━━━━━━━━━━╸━━━━━━━━━━━━━━━━━━━━ 54.8/112.2 MB 272.3 kB/s eta 0:03:31

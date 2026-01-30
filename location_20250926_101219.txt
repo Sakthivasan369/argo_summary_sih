@@ -1,0 +1,14 @@
+DEVICE LOCATION INFORMATION
+==================================================
+
+Coordinates: 0.488, 74.179
+City: Mumbai
+Region: Maharashtra
+Country: India
+Postal Code: 400009
+Timezone: Asia/Kolkata
+IP Address: 14.96.234.22
+ISP: N/A
+Retrieved: 2025-09-26 10:12:19
+
+Google Maps: https://maps.google.com/?q=0.488,74.179
